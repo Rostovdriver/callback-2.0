@@ -1,0 +1,6 @@
+
+
+RewriteEngine On
+RewriteRule ^submit-callback$ /postmaster.php [L,NC]
+RewriteRule ^get-csrf-token$ /postmaster.php?action=get_csrf_token [L,NC]
+
